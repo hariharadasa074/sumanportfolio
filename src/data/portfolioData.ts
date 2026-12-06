@@ -179,7 +179,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: '2D CAD Drawing',
         levelDescription: 'Orthographic projections, assembly drawings, section views, geometric dimensioning and tolerancing (GD&T)',
-        applications: 'Machine part drafting, workshop fabrication blueprints, hydraulic layout schematics'
+        applications:, Screenshot (508).png, 'Machine part drafting, workshop fabrication blueprints, hydraulic layout schematics'
       },
       {
         name: '3D CAD Drawing',
